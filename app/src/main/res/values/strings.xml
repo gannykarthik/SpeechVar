@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpeechSeparator</string>
+    <string name="title_home">Speech Separator</string>
+    <string name="subtitle_home">AI-Powered Audio Source Separation</string>
+    <string name="btn_pick_audio">Select Audio File</string>
+    <string name="btn_record">Record Audio</string>
+    <string name="btn_separate">Separate Sources</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_export">Export</string>
+    <string name="label_original">Original Audio</string>
+    <string name="label_speaker1">Speaker 1</string>
+    <string name="label_speaker2">Speaker 2</string>
+    <string name="label_no_file">No audio file selected</string>
+    <string name="label_processing">Processing audio…</string>
+    <string name="label_status_ready">Ready</string>
+    <string name="label_status_recording">Recording…</string>
+    <string name="label_status_processing">Separating sources…</string>
+    <string name="label_status_done">Separation complete!</string>
+    <string name="label_status_error">An error occurred</string>
+    <string name="label_model_not_found">TFLite model not found. Using demo mode.</string>
+    <string name="label_demo_mode">Demo Mode</string>
+    <string name="hint_drag_drop">Tap to select an audio file or use the microphone to record</string>
+</resources>

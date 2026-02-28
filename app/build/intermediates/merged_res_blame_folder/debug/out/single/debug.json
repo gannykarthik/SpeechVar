@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_circle_gradient.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_circle_gradient.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_button_outline.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_card.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_card_elevated.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_card_elevated.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_status_recording.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_status_recording.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_status_badge.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "com.example.speechseparator.app-merged_res-35:/drawable_bg_button_gradient.xml.flat",
+        "source": "com.example.speechseparator.app-main-37:/drawable/bg_button_gradient.xml"
+    }
+]

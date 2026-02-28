@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette - Deep Purple / Violet -->
+    <color name="purple_primary">#FF6C63FF</color>
+    <color name="purple_primary_dark">#FF5A52D5</color>
+    <color name="purple_light">#FF9D97FF</color>
+    <color name="purple_surface">#FF1E1B2E</color>
+
+    <!-- Accent -->
+    <color name="accent_cyan">#FF00D2FF</color>
+    <color name="accent_green">#FF00E676</color>
+    <color name="accent_pink">#FFFF6B9D</color>
+    <color name="accent_orange">#FFFFAB40</color>
+
+    <!-- Background / Surface -->
+    <color name="bg_dark">#FF0F0D1A</color>
+    <color name="bg_card">#FF1A1730</color>
+    <color name="bg_card_elevated">#FF252240</color>
+    <color name="bg_surface">#FF161330</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_hint">#66FFFFFF</color>
+
+    <!-- Waveform -->
+    <color name="waveform_primary">#FF6C63FF</color>
+    <color name="waveform_secondary">#FF00D2FF</color>
+    <color name="waveform_background">#33FFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_success">#FF00E676</color>
+    <color name="status_error">#FFFF5252</color>
+    <color name="status_warning">#FFFFAB40</color>
+    <color name="status_processing">#FF6C63FF</color>
+</resources>
